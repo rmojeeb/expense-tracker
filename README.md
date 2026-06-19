@@ -1,0 +1,1 @@
+Expense Tracker is a Python CLI application for managing personal finances. Users can record expenses, categorize spending, view transaction history, and analyze spending patterns. The application stores data in a CSV file for persistence and requires no external dependencies.
